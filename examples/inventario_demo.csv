@@ -1,0 +1,5 @@
+id,common_name,subject,issuer,valid_from,expires_on,environment,owner,notes
+CERT-001,api.dev.exemplo.test,CN=api.dev.exemplo.test,CA Demo Interna,2025-01-15,2026-12-20,DEV,Equipe Aplicacoes,Registro sintetico expirado
+CERT-002,portal.hml.exemplo.test,CN=portal.hml.exemplo.test,CA Demo Corporativa,2025-03-01,2027-01-10,HML,Equipe Plataforma,Registro sintetico proximo do vencimento
+CERT-003,sso.prd.exemplo.test,CN=sso.prd.exemplo.test,CA Demo Corporativa,2025-04-10,2027-06-30,PRD,Equipe Identidade,Registro sintetico valido
+CERT-004,novo.api.exemplo.test,CN=novo.api.exemplo.test,CA Demo Futura,2027-01-01,2027-12-31,DEV,Equipe Aplicacoes,Registro sintetico ainda nao valido
